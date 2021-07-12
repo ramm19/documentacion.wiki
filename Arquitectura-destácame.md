@@ -24,6 +24,15 @@ La siguiente imagen representa la accesibilidad que tiene una capa con respecto 
 
 
 # Ejemplo
+Para el ejemplo se ocupara el flujo de la validación de email.
+## Domain
+###Model
+
+`package com.destacame.cl.domain.models.dto.useCases
+class ValidateEmailUseCaseEntry(
+    val email: String,
+    val code: String
+)`
 
 
 
